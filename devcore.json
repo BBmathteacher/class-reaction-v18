@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "app": "Class Reaction",
+  "repository": "BBmathteacher/class-reaction-v18",
+  "version": "1.8.8",
+  "stage": "開発中",
+  "publicUrl": "https://bbmathteacher.github.io/class-reaction-v18/",
+  "updatedAt": "2026-12-09T14:30:00+09:00",
+  "features": [
+    {
+      "id": "teacher-classes",
+      "title": "教員ログインと授業（授業集団）の管理",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "index.html（教員ログイン・授業一覧・新しい授業を追加）。自動テスト・検証記録なし。GitHub Pages「pages build and deployment」成功（run 46568624889, 2026-12-01, 5b9bbe7）"
+    },
+    {
+      "id": "student-entry",
+      "title": "生徒の名前・番号登録と承認待ち",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "index.html（STEP 2 名前・番号を登録・承認待ち）。匿名認証を使用。GitHub Pages「pages build and deployment」成功（run 46568624889, 2026-12-01, 5b9bbe7）"
+    },
+    {
+      "id": "reaction",
+      "title": "授業中のリアクション・問題への回答",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "index.html（今日の授業・生徒別回答）。GitHub Pages「pages build and deployment」成功（run 46568624889, 2026-12-01, 5b9bbe7）"
+    },
+    {
+      "id": "peer-teaching",
+      "title": "教え合いレーダー・教え合い候補・感謝",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "index.html。GitHub Pages「pages build and deployment」成功（run 46568624889, 2026-12-01, 5b9bbe7）"
+    },
+    {
+      "id": "analysis",
+      "title": "教え合い活動・貢献度分析・比較分析",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "index.html。GitHub Pages「pages build and deployment」成功（run 46568624889, 2026-12-01, 5b9bbe7）"
+    },
+    {
+      "id": "reflection",
+      "title": "授業の振り返り・授業終了の確認",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "index.html。GitHub Pages「pages build and deployment」成功（run 46568624889, 2026-12-01, 5b9bbe7）"
+    },
+    {
+      "id": "attendance",
+      "title": "出欠記録",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "2026-12-01「Release Class Reaction v1.8.8 attendance management」。GitHub Pages「pages build and deployment」成功（run 46568624889, 2026-12-01, 5b9bbe7）"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "size",
+      "title": "index.html が約2.8MB（画像の埋め込みと推定）。画像の外部ファイル化で通信量を削減",
+      "status": "未着手",
+      "priority": "高"
+    },
+    {
+      "id": "tests",
+      "title": "主要フローの自動テスト追加",
+      "status": "未着手",
+      "priority": "中"
+    },
+    {
+      "id": "karte",
+      "title": "BB Education 生徒カルテへの学習記録連携（共通名簿 v1 が前提）",
+      "status": "未着手",
+      "priority": "低"
+    }
+  ],
+  "bugs": [],
+  "tests": {
+    "lastRunAt": null,
+    "passed": null,
+    "failed": null,
+    "skipped": null,
+    "source": "リポジトリに自動テストなし"
+  },
+  "deploy": {
+    "status": "success",
+    "at": "2026-12-01T03:27:52Z",
+    "url": "https://bbmathteacher.github.io/class-reaction-v18/",
+    "source": "GitHub Pages run 46568624889"
+  },
+  "dependencies": [
+    {
+      "app": "BB Education",
+      "status": "implemented",
+      "kind": "ポータルからのリンク（2026-12-09 確認）"
+    },
+    {
+      "app": "BB Education",
+      "status": "planned",
+      "kind": "共通ログイン・共通名簿"
+    }
+  ],
+  "resources": {
+    "firebaseProject": "class-reaction-v18",
+    "notes": "容量・読み書き回数は Dev Core の Resource Monitor で管理。未取得の値は null"
+  },
+  "handover": "HANDOVER.md"
+}
