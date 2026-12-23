@@ -5,7 +5,7 @@
   "version": "1.8.8",
   "stage": "開発中",
   "publicUrl": "https://bbmathteacher.github.io/class-reaction-v18/",
-  "updatedAt": "2026-12-09T14:30:00+09:00",
+  "updatedAt": "2026-12-24T08:30:00+09:00",
   "features": [
     {
       "id": "teacher-classes",
@@ -62,6 +62,14 @@
       "verified": false,
       "released": true,
       "evidence": "2026-12-01「Release Class Reaction v1.8.8 attendance management」。GitHub Pages「pages build and deployment」成功（run 46568624889, 2026-12-01, 5b9bbe7）"
+    },
+    {
+      "id": "read-growth",
+      "title": "過去の記録が増えても読み取りが増えない",
+      "implemented": true,
+      "verified": true,
+      "released": false,
+      "evidence": "合成データでの試験（2026-12-24、tests/ または手元）。本番では未確認"
     }
   ],
   "tasks": [
